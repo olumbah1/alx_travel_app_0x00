@@ -1,4 +1,3 @@
-from django.shortcuts import render
 from .serializers import CustomUserSerializer, ListingSerializer, BookingSerializer, ReviewSerializer
 from .models import CustomUser, Listing, Booking, Review
 from rest_framework import viewsets, permissions
@@ -6,7 +5,7 @@ from rest_framework.permissions import AllowAny, IsAuthenticated
 
 # Create your views here.
 class CustomUserViewSet(viewsets.ModelViewSet):
-    queryset = CustomUser.objects.all()
+    queryset = CustomUser.objects.all() 
     serializer_class = CustomUserSerializer
     permission_classes = [permissions.AllowAny]
     
